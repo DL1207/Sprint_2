@@ -11,9 +11,9 @@ public class Main {
 
         service.ShoppingCart cart = new service.ShoppingCart(products);
 
-        System.out.println("Общая сумма товаров без скидки: " + cart.getTotalPriceWithoutDiscount());
-        System.out.println("Общая сумма товаров со скидкой: " + cart.getTotalPriceWithDiscount());
-        System.out.println("Сумма вегетарианских продуктов без скидки: " +
-                cart.getVegetarianTotalPriceWithoutDiscount());
+        System.out.printf("Общая сумма товаров без скидки: " + cart.getTotalPriceWithoutDiscount() +"\n");
+        System.out.printf("Общая сумма товаров со скидкой: " + cart.getTotalPriceWithDiscount() +"\n");
+        System.out.printf("Сумма вегетарианских продуктов без скидки: " +
+                cart.getVegetarianTotalPriceWithoutDiscount() + "\n");
     }
 }
